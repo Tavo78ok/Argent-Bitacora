@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Argent Bitácora
+Comment=Control de logs del sistema
+Exec=argent-bitacora
+Icon=io.openargentos.Bitacora
+Terminal=false
+Type=Application
+Categories=System;Utility;Settings;
+Keywords=logs;journal;bitacora;argent;
+StartupNotify=true
+StartupWMClass=io.openargentos.Bitacora
